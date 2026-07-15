@@ -1,0 +1,241 @@
+asset_name,facility_type,square_footage,estimated_value_usd,latitude,longitude
+Port Zone Hub 1 Main Terminal,Primary Maritime Hub,113044,8072479.66,22.3345999,91.8286331
+Port Zone Hub 1 - Ancillary Unit A,Fulfillment Center,26030,1732684.96,22.33619622,91.82898474
+Port Zone Hub 1 - Ancillary Unit B,Cold Storage Hub,39442,2390760.38,22.33161589,91.82550425
+Port Zone Hub 1 - Ancillary Unit C,Container Depot,72015,3976074.92,22.33819137,91.826948
+Port Zone Hub 1 - Ancillary Unit D,Container Depot,55276,4582564.67,22.33196803,91.8261074
+Port Zone Hub 1 - Ancillary Unit E,Container Depot,38115,3967431.48,22.33244379,91.82382564
+Port Zone Hub 1 - Ancillary Unit F,Bulk Material Storage,41839,4585501.39,22.34099031,91.82914767
+Port Zone Hub 1 - Ancillary Unit G,Bulk Material Storage,25585,1641155.06,22.33791819,91.8224763
+Port Zone Hub 1 - Ancillary Unit H,Cross-Docking Terminal,36026,4515083.08,22.33394828,91.82328027
+Port Zone Hub 1 - Ancillary Unit I,Cold Storage Hub,49641,1881561.92,22.33752163,91.83253582
+Sunderbad Courier Service Main Terminal,Primary Maritime Hub,96009,8783840.86,22.3371329,91.7892069
+Sunderbad Courier Service - Ancillary Unit A,Cold Storage Hub,66213,2870339.76,22.33756494,91.79285566
+Sunderbad Courier Service - Ancillary Unit B,Bulk Material Storage,45786,4748850.22,22.33451684,91.79172967
+Sunderbad Courier Service - Ancillary Unit C,Cross-Docking Terminal,25963,1644764.77,22.33146135,91.78498948
+Sunderbad Courier Service - Ancillary Unit D,Bulk Material Storage,27958,2496603.39,22.34380865,91.79457492
+Sunderbad Courier Service - Ancillary Unit E,Fulfillment Center,33475,2090745.81,22.33081067,91.79363696
+Sunderbad Courier Service - Ancillary Unit F,Bulk Material Storage,61998,4417545.51,22.33622003,91.79132376
+Sunderbad Courier Service - Ancillary Unit G,Bulk Material Storage,57785,2069036.62,22.33978642,91.78307213
+Sunderbad Courier Service - Ancillary Unit H,Fulfillment Center,55904,3708358.25,22.34402567,91.79242463
+Sunderbad Courier Service - Ancillary Unit I,Cold Storage Hub,57976,2718340.62,22.34215711,91.78634745
+Port Zone Hub 3 Main Terminal,Primary Maritime Hub,127524,8010253.41,22.3235589,91.8192331
+Port Zone Hub 3 - Ancillary Unit A,Bulk Material Storage,55005,1595704.29,22.32167558,91.82188137
+Port Zone Hub 3 - Ancillary Unit B,Cross-Docking Terminal,35519,2367829.39,22.31933168,91.81261215
+Port Zone Hub 3 - Ancillary Unit C,Cold Storage Hub,37502,2117236.91,22.3290555,91.8172654
+Port Zone Hub 3 - Ancillary Unit D,Cold Storage Hub,71966,1834759.06,22.32323776,91.81944158
+Port Zone Hub 3 - Ancillary Unit E,Bulk Material Storage,26048,4608523.06,22.32883085,91.81831795
+Port Zone Hub 3 - Ancillary Unit F,Fulfillment Center,42249,3934133.44,22.31816696,91.82077134
+Port Zone Hub 3 - Ancillary Unit G,Cross-Docking Terminal,21864,1956929.19,22.32837579,91.82328371
+Port Zone Hub 3 - Ancillary Unit H,Container Depot,33837,3214063.03,22.32804205,91.82080712
+Port Zone Hub 3 - Ancillary Unit I,Cross-Docking Terminal,26731,3007077.31,22.32543473,91.81706664
+Port Zone Hub 4 Main Terminal,Primary Maritime Hub,131635,8657955.34,22.3042567,91.7974185
+Port Zone Hub 4 - Ancillary Unit A,Cold Storage Hub,74514,3849548.28,22.3080403,91.7989467
+Port Zone Hub 4 - Ancillary Unit B,Cross-Docking Terminal,43705,2984315.78,22.30569597,91.80316323
+Port Zone Hub 4 - Ancillary Unit C,Bulk Material Storage,49136,2541908.28,22.30721516,91.79761983
+Port Zone Hub 4 - Ancillary Unit D,Fulfillment Center,59722,1710043.07,22.30023187,91.79506477
+Port Zone Hub 4 - Ancillary Unit E,Fulfillment Center,29902,1879006.96,22.3072944,91.80334275
+Port Zone Hub 4 - Ancillary Unit F,Bulk Material Storage,72276,3075905.74,22.30451775,91.80429792
+Port Zone Hub 4 - Ancillary Unit G,Cold Storage Hub,36185,1243757.42,22.31016815,91.79788091
+Port Zone Hub 4 - Ancillary Unit H,Fulfillment Center,29980,3418756.19,22.30944647,91.80203421
+Port Zone Hub 4 - Ancillary Unit I,Container Depot,23235,2713335.23,22.30946264,91.79153017
+Port Zone Hub 5 Main Terminal,Primary Maritime Hub,132297,8727202.68,22.3461408,91.7868372
+Port Zone Hub 5 - Ancillary Unit A,Cold Storage Hub,67403,1931238.47,22.34802442,91.78917441
+Port Zone Hub 5 - Ancillary Unit B,Cross-Docking Terminal,22755,2815920.73,22.34122136,91.79051489
+Port Zone Hub 5 - Ancillary Unit C,Container Depot,40002,1643129.79,22.34547567,91.78576363
+Port Zone Hub 5 - Ancillary Unit D,Bulk Material Storage,32996,2398693.51,22.34438138,91.781145
+Port Zone Hub 5 - Ancillary Unit E,Cross-Docking Terminal,67551,4335565.31,22.3396274,91.79187022
+Port Zone Hub 5 - Ancillary Unit F,Cross-Docking Terminal,63330,3908163.33,22.35028249,91.78129555
+Port Zone Hub 5 - Ancillary Unit G,Cold Storage Hub,41991,4708476.72,22.34167663,91.78265908
+Port Zone Hub 5 - Ancillary Unit H,Fulfillment Center,73942,4764559.3,22.34815435,91.78499462
+Port Zone Hub 5 - Ancillary Unit I,Fulfillment Center,24878,2553810.14,22.35106068,91.78800641
+Port Zone Hub 6 Main Terminal,Primary Maritime Hub,145831,7069930.1,22.315248,91.8105328
+Port Zone Hub 6 - Ancillary Unit A,Fulfillment Center,25115,4157067.09,22.31964862,91.81483468
+Port Zone Hub 6 - Ancillary Unit B,Bulk Material Storage,28453,3779111.4,22.31023213,91.80616245
+Port Zone Hub 6 - Ancillary Unit C,Fulfillment Center,52619,1706575.52,22.3126981,91.81726411
+Port Zone Hub 6 - Ancillary Unit D,Bulk Material Storage,73129,2994846.46,22.31708408,91.80554827
+Port Zone Hub 6 - Ancillary Unit E,Fulfillment Center,66149,1222249.27,22.32043249,91.8172984
+Port Zone Hub 6 - Ancillary Unit F,Cross-Docking Terminal,49773,1309342.51,22.309725,91.80831434
+Port Zone Hub 6 - Ancillary Unit G,Cold Storage Hub,30731,2516770.77,22.31983191,91.81047886
+Port Zone Hub 6 - Ancillary Unit H,Bulk Material Storage,70182,1765097.88,22.31573512,91.81553985
+Port Zone Hub 6 - Ancillary Unit I,Bulk Material Storage,25990,4171651.95,22.31233172,91.80434887
+Port Zone Hub 7 Main Terminal,Primary Maritime Hub,115987,7424395.55,22.3160601,91.8116524
+Port Zone Hub 7 - Ancillary Unit A,Container Depot,35253,1850987.31,22.31396531,91.80689742
+Port Zone Hub 7 - Ancillary Unit B,Bulk Material Storage,38546,2694087.63,22.32223118,91.80907207
+Port Zone Hub 7 - Ancillary Unit C,Cross-Docking Terminal,38566,3605472.68,22.31546002,91.80999668
+Port Zone Hub 7 - Ancillary Unit D,Container Depot,58579,2424257.57,22.32139335,91.81099256
+Port Zone Hub 7 - Ancillary Unit E,Cross-Docking Terminal,25125,4519660.82,22.3103573,91.8125963
+Port Zone Hub 7 - Ancillary Unit F,Container Depot,28998,4499595.59,22.31114092,91.80826213
+Port Zone Hub 7 - Ancillary Unit G,Cold Storage Hub,20545,3453960.01,22.31616818,91.81661765
+Port Zone Hub 7 - Ancillary Unit H,Fulfillment Center,46136,2051123.38,22.30911242,91.81083247
+Port Zone Hub 7 - Ancillary Unit I,Fulfillment Center,31454,3988472.2,22.31496236,91.818489
+Port Zone Hub 8 Main Terminal,Primary Maritime Hub,144864,7698777.99,22.3128861,91.8072235
+Port Zone Hub 8 - Ancillary Unit A,Container Depot,45309,4763161.41,22.30856113,91.80978725
+Port Zone Hub 8 - Ancillary Unit B,Cross-Docking Terminal,39807,2031247.14,22.31951209,91.80075883
+Port Zone Hub 8 - Ancillary Unit C,Fulfillment Center,22113,1897242.89,22.3162209,91.80975034
+Port Zone Hub 8 - Ancillary Unit D,Bulk Material Storage,52434,2013365.97,22.31523381,91.80773063
+Port Zone Hub 8 - Ancillary Unit E,Fulfillment Center,37783,2945471.43,22.30707396,91.80888658
+Port Zone Hub 8 - Ancillary Unit F,Fulfillment Center,23868,2376869.18,22.31037745,91.81313538
+Port Zone Hub 8 - Ancillary Unit G,Fulfillment Center,57705,4291264.91,22.31750806,91.80526832
+Port Zone Hub 8 - Ancillary Unit H,Fulfillment Center,23816,1280189.18,22.31888805,91.81306813
+Port Zone Hub 8 - Ancillary Unit I,Cold Storage Hub,51433,4180077.33,22.31504062,91.81400244
+Port Zone Hub 9 Main Terminal,Primary Maritime Hub,97609,5443038.62,22.3137481,91.8084112
+Port Zone Hub 9 - Ancillary Unit A,Container Depot,54069,3155604.18,22.31522571,91.81023301
+Port Zone Hub 9 - Ancillary Unit B,Cross-Docking Terminal,41447,1259325.25,22.30943006,91.80413877
+Port Zone Hub 9 - Ancillary Unit C,Fulfillment Center,50506,3305491.59,22.31299178,91.80877289
+Port Zone Hub 9 - Ancillary Unit D,Fulfillment Center,71884,1724658.05,22.30963799,91.81487841
+Port Zone Hub 9 - Ancillary Unit E,Bulk Material Storage,33437,2988834.01,22.3148893,91.80906485
+Port Zone Hub 9 - Ancillary Unit F,Fulfillment Center,54262,4739780.99,22.32007931,91.81389215
+Port Zone Hub 9 - Ancillary Unit G,Cold Storage Hub,28108,2928238.35,22.30973896,91.80220822
+Port Zone Hub 9 - Ancillary Unit H,Cross-Docking Terminal,36611,2628014.16,22.31484151,91.81354575
+Port Zone Hub 9 - Ancillary Unit I,Bulk Material Storage,46856,4065850.34,22.31713758,91.81009408
+Port Zone Hub 10 Main Terminal,Primary Maritime Hub,120596,8696384.52,22.306124,91.7952183
+Port Zone Hub 10 - Ancillary Unit A,Cross-Docking Terminal,67704,4190243.01,22.30846752,91.79040655
+Port Zone Hub 10 - Ancillary Unit B,Bulk Material Storage,49394,3460309.14,22.30711153,91.79519535
+Port Zone Hub 10 - Ancillary Unit C,Cold Storage Hub,24035,3181739.7,22.29967839,91.79946875
+Port Zone Hub 10 - Ancillary Unit D,Bulk Material Storage,66566,3933886.22,22.30397539,91.80095232
+Port Zone Hub 10 - Ancillary Unit E,Container Depot,68577,1924660.56,22.29920706,91.79696397
+Port Zone Hub 10 - Ancillary Unit F,Cold Storage Hub,25784,4662957.68,22.3108325,91.79729848
+Port Zone Hub 10 - Ancillary Unit G,Cross-Docking Terminal,31279,2440285.06,22.30925419,91.79503505
+Port Zone Hub 10 - Ancillary Unit H,Cold Storage Hub,33019,4433705.47,22.29921018,91.79777127
+Port Zone Hub 10 - Ancillary Unit I,Cold Storage Hub,45839,1305043.8,22.31088754,91.79609784
+Port Zone Hub 11 Main Terminal,Primary Maritime Hub,93650,8710290.76,22.3071045,91.796035
+Port Zone Hub 11 - Ancillary Unit A,Cold Storage Hub,46822,3716755.86,22.31018308,91.79350244
+Port Zone Hub 11 - Ancillary Unit B,Bulk Material Storage,48801,2257984.88,22.30891525,91.80230772
+Port Zone Hub 11 - Ancillary Unit C,Container Depot,59308,3410142.01,22.31184144,91.79662642
+Port Zone Hub 11 - Ancillary Unit D,Bulk Material Storage,44103,2471970.92,22.30904047,91.79131032
+Port Zone Hub 11 - Ancillary Unit E,Bulk Material Storage,41633,1337848.66,22.31401454,91.80112578
+Port Zone Hub 11 - Ancillary Unit F,Fulfillment Center,45513,2530341.24,22.30181575,91.80078441
+Port Zone Hub 11 - Ancillary Unit G,Bulk Material Storage,34438,2033944.15,22.30958374,91.79628883
+Port Zone Hub 11 - Ancillary Unit H,Fulfillment Center,55357,4759597.66,22.30637552,91.80031903
+Port Zone Hub 11 - Ancillary Unit I,Bulk Material Storage,58139,2981594.28,22.31076736,91.79149745
+Port Zone Hub 12 Main Terminal,Primary Maritime Hub,112814,8146944.21,22.3090897,91.8017765
+Port Zone Hub 12 - Ancillary Unit A,Bulk Material Storage,24824,2480649.37,22.3104229,91.79983519
+Port Zone Hub 12 - Ancillary Unit B,Container Depot,54832,1590132.6,22.30505708,91.80264528
+Port Zone Hub 12 - Ancillary Unit C,Bulk Material Storage,48514,1871129.25,22.30259174,91.80566227
+Port Zone Hub 12 - Ancillary Unit D,Container Depot,73528,3916631.93,22.30222414,91.79812976
+Port Zone Hub 12 - Ancillary Unit E,Cross-Docking Terminal,23243,3741861.26,22.31264073,91.80324486
+Port Zone Hub 12 - Ancillary Unit F,Cold Storage Hub,65733,1862336.77,22.30531532,91.80029008
+Port Zone Hub 12 - Ancillary Unit G,Fulfillment Center,64729,1934065.9,22.30666301,91.79843009
+Port Zone Hub 12 - Ancillary Unit H,Fulfillment Center,67793,2254338.2,22.3042299,91.80113628
+Port Zone Hub 12 - Ancillary Unit I,Cross-Docking Terminal,29390,1517595.76,22.30541291,91.80837578
+Port Zone Hub 13 Main Terminal,Primary Maritime Hub,98030,7135358.94,22.3099826,91.803027
+Port Zone Hub 13 - Ancillary Unit A,Bulk Material Storage,33860,2764452.54,22.30695101,91.79850342
+Port Zone Hub 13 - Ancillary Unit B,Fulfillment Center,52286,2484167.66,22.30903776,91.80961136
+Port Zone Hub 13 - Ancillary Unit C,Cold Storage Hub,49552,1944034.22,22.30654625,91.80904433
+Port Zone Hub 13 - Ancillary Unit D,Fulfillment Center,70262,2331902.22,22.3089056,91.80167723
+Port Zone Hub 13 - Ancillary Unit E,Cross-Docking Terminal,53525,3167879.72,22.31095599,91.80381936
+Port Zone Hub 13 - Ancillary Unit F,Bulk Material Storage,71129,2354428.2,22.30628094,91.79769897
+Port Zone Hub 13 - Ancillary Unit G,Fulfillment Center,24103,1448486.98,22.31642069,91.80947954
+Port Zone Hub 13 - Ancillary Unit H,Cold Storage Hub,26087,1547024.77,22.30432604,91.79881095
+Port Zone Hub 13 - Ancillary Unit I,Container Depot,34461,2888488.94,22.31189624,91.79753397
+Port Zone Hub 14 Main Terminal,Primary Maritime Hub,146575,7931335.56,22.3120252,91.8060242
+Port Zone Hub 14 - Ancillary Unit A,Cold Storage Hub,46629,3636331.4,22.31659962,91.81208071
+Port Zone Hub 14 - Ancillary Unit B,Bulk Material Storage,58152,4518430.74,22.30537075,91.81143835
+Port Zone Hub 14 - Ancillary Unit C,Container Depot,45567,2248595.45,22.31620334,91.80792975
+Port Zone Hub 14 - Ancillary Unit D,Bulk Material Storage,26318,1416676.85,22.31683858,91.80919189
+Port Zone Hub 14 - Ancillary Unit E,Bulk Material Storage,64326,2087893.05,22.31698811,91.80306524
+Port Zone Hub 14 - Ancillary Unit F,Container Depot,69578,2665456.37,22.31285667,91.81196946
+Port Zone Hub 14 - Ancillary Unit G,Bulk Material Storage,32023,1737065.64,22.30707987,91.80802936
+Port Zone Hub 14 - Ancillary Unit H,Bulk Material Storage,72586,1684258.59,22.31112455,91.80896398
+Port Zone Hub 14 - Ancillary Unit I,Fulfillment Center,23792,3434517.71,22.30713519,91.79907593
+Port Zone Hub 15 Main Terminal,Primary Maritime Hub,112256,9228204.01,22.2902688,91.7909779
+Port Zone Hub 15 - Ancillary Unit A,Cross-Docking Terminal,52330,1558398.24,22.29115778,91.78658331
+Port Zone Hub 15 - Ancillary Unit B,Cold Storage Hub,32229,2230602.17,22.2878885,91.79179392
+Port Zone Hub 15 - Ancillary Unit C,Fulfillment Center,67563,1864715.49,22.28545609,91.78988149
+Port Zone Hub 15 - Ancillary Unit D,Fulfillment Center,45365,3294024.21,22.29719032,91.79320935
+Port Zone Hub 15 - Ancillary Unit E,Fulfillment Center,29268,4032920.39,22.28864358,91.78426458
+Port Zone Hub 15 - Ancillary Unit F,Cold Storage Hub,58979,4329800.15,22.28533416,91.79757251
+Port Zone Hub 15 - Ancillary Unit G,Container Depot,36671,4182481.46,22.28967099,91.79498611
+Port Zone Hub 15 - Ancillary Unit H,Bulk Material Storage,25479,1880479.64,22.29355864,91.78599706
+Port Zone Hub 15 - Ancillary Unit I,Bulk Material Storage,51880,3164748.6,22.29618331,91.79341311
+Port Zone Hub 16 Main Terminal,Primary Maritime Hub,144846,6964358.77,22.34652,91.7685035
+Port Zone Hub 16 - Ancillary Unit A,Bulk Material Storage,43948,1526152.75,22.34381321,91.765006
+Port Zone Hub 16 - Ancillary Unit B,Bulk Material Storage,26422,2732355.17,22.34483936,91.7653945
+Port Zone Hub 16 - Ancillary Unit C,Fulfillment Center,44833,2709903.18,22.34757771,91.77235035
+Port Zone Hub 16 - Ancillary Unit D,Cross-Docking Terminal,29957,4265555.99,22.35119209,91.7727699
+Port Zone Hub 16 - Ancillary Unit E,Cold Storage Hub,44717,3225703.58,22.34569496,91.76844209
+Port Zone Hub 16 - Ancillary Unit F,Container Depot,66107,2811971.07,22.34784703,91.76313344
+Port Zone Hub 16 - Ancillary Unit G,Cold Storage Hub,60445,2379265.49,22.34281156,91.76814671
+Port Zone Hub 16 - Ancillary Unit H,Container Depot,27200,1360800.67,22.34092439,91.76366566
+Port Zone Hub 16 - Ancillary Unit I,Container Depot,27271,2397898.08,22.34662623,91.76898474
+Port Zone Hub 17 Main Terminal,Primary Maritime Hub,139479,6388529.62,22.290377,91.7880672
+Port Zone Hub 17 - Ancillary Unit A,Fulfillment Center,71615,4079607.57,22.28663932,91.78784474
+Port Zone Hub 17 - Ancillary Unit B,Bulk Material Storage,41063,1574040.14,22.28946946,91.7826323
+Port Zone Hub 17 - Ancillary Unit C,Container Depot,33366,4111301.29,22.28381519,91.78787861
+Port Zone Hub 17 - Ancillary Unit D,Bulk Material Storage,54132,3736610.93,22.28859546,91.78849326
+Port Zone Hub 17 - Ancillary Unit E,Cross-Docking Terminal,48043,1248871.7,22.29698232,91.79498693
+Port Zone Hub 17 - Ancillary Unit F,Bulk Material Storage,49803,3282265.7,22.28560062,91.79402321
+Port Zone Hub 17 - Ancillary Unit G,Bulk Material Storage,46965,2969750.52,22.28791991,91.78949883
+Port Zone Hub 17 - Ancillary Unit H,Bulk Material Storage,40989,3466061.97,22.2909401,91.79248646
+Port Zone Hub 17 - Ancillary Unit I,Bulk Material Storage,61010,1450447.96,22.29710595,91.79370839
+Port Zone Hub 18 Main Terminal,Primary Maritime Hub,145957,9379107.62,22.2469753,91.7931988
+Port Zone Hub 18 - Ancillary Unit A,Cold Storage Hub,53010,3269470.42,22.25125313,91.79833758
+Port Zone Hub 18 - Ancillary Unit B,Container Depot,39833,3025868.69,22.24717629,91.79389165
+Port Zone Hub 18 - Ancillary Unit C,Fulfillment Center,22140,3239937.76,22.25197825,91.79491315
+Port Zone Hub 18 - Ancillary Unit D,Cross-Docking Terminal,45604,3297579.18,22.24288229,91.7966048
+Port Zone Hub 18 - Ancillary Unit E,Container Depot,65416,1361553.36,22.24832542,91.78973007
+Port Zone Hub 18 - Ancillary Unit F,Cold Storage Hub,61297,3945004.03,22.25388764,91.79403261
+Port Zone Hub 18 - Ancillary Unit G,Bulk Material Storage,58622,1382267.41,22.24130953,91.79051775
+Port Zone Hub 18 - Ancillary Unit H,Bulk Material Storage,32729,2712691.96,22.24121093,91.79421674
+Port Zone Hub 18 - Ancillary Unit I,Fulfillment Center,34161,1780976.05,22.24399083,91.78883103
+Port Zone Hub 19 Main Terminal,Primary Maritime Hub,120291,5483668,22.3055625,91.7983531
+Port Zone Hub 19 - Ancillary Unit A,Cold Storage Hub,49738,2390490.61,22.3054981,91.79919137
+Port Zone Hub 19 - Ancillary Unit B,Fulfillment Center,43357,2094964.2,22.29914333,91.8028027
+Port Zone Hub 19 - Ancillary Unit C,Cold Storage Hub,27818,3811546.25,22.3025889,91.7976117
+Port Zone Hub 19 - Ancillary Unit D,Cold Storage Hub,52982,4358304.66,22.3085234,91.8042407
+Port Zone Hub 19 - Ancillary Unit E,Cold Storage Hub,40115,4186398.9,22.3032766,91.7976089
+Port Zone Hub 19 - Ancillary Unit F,Cold Storage Hub,32549,3174702.32,22.303837,91.80213287
+Port Zone Hub 19 - Ancillary Unit G,Cross-Docking Terminal,53628,4421801.28,22.30384471,91.79910919
+Port Zone Hub 19 - Ancillary Unit H,Bulk Material Storage,39310,2964314.23,22.30588026,91.79783406
+Port Zone Hub 19 - Ancillary Unit I,Fulfillment Center,61221,2729989.56,22.29888674,91.79366234
+Port Zone Hub 20 Main Terminal,Primary Maritime Hub,105685,7867112.42,22.3111072,91.8046858
+Port Zone Hub 20 - Ancillary Unit A,Fulfillment Center,64085,1563621.55,22.31732255,91.79784348
+Port Zone Hub 20 - Ancillary Unit B,Cross-Docking Terminal,68773,2435133.36,22.31714006,91.80768075
+Port Zone Hub 20 - Ancillary Unit C,Cross-Docking Terminal,43352,2727027.52,22.31729831,91.80714275
+Port Zone Hub 20 - Ancillary Unit D,Cold Storage Hub,23568,3773423.95,22.30935798,91.80864606
+Port Zone Hub 20 - Ancillary Unit E,Container Depot,37222,3694242.02,22.31198339,91.80946283
+Port Zone Hub 20 - Ancillary Unit F,Cross-Docking Terminal,70075,2423663.07,22.30475179,91.8052279
+Port Zone Hub 20 - Ancillary Unit G,Cross-Docking Terminal,71493,3073655.95,22.31793348,91.80504827
+Port Zone Hub 20 - Ancillary Unit H,Bulk Material Storage,23894,4027059.4,22.31789491,91.8029226
+Port Zone Hub 20 - Ancillary Unit I,Bulk Material Storage,33269,2242317.97,22.31609399,91.79780018
+চট্টগ্রাম বন্দর Main Terminal,Logistics Warehouse,86150,8225747.68,22.3109231,91.8035462
+চট্টগ্রাম বন্দর - Ancillary Unit A,Cross-Docking Terminal,37858,1409027.51,22.31791762,91.80115594
+চট্টগ্রাম বন্দর - Ancillary Unit B,Bulk Material Storage,72257,2072549.57,22.31324825,91.79994313
+চট্টগ্রাম বন্দর - Ancillary Unit C,Cross-Docking Terminal,56870,4276344.18,22.31168523,91.80381599
+চট্টগ্রাম বন্দর - Ancillary Unit D,Cold Storage Hub,38913,1209225.36,22.31393209,91.80023173
+চট্টগ্রাম বন্দর - Ancillary Unit E,Cross-Docking Terminal,37914,2724383.89,22.30682402,91.80407494
+চট্টগ্রাম বন্দর - Ancillary Unit F,Container Depot,64287,4116869.26,22.31584189,91.79664035
+চট্টগ্রাম বন্দর - Ancillary Unit G,Bulk Material Storage,25853,4439414.82,22.30993597,91.8010931
+চট্টগ্রাম বন্দর - Ancillary Unit H,Cold Storage Hub,49584,4616569.41,22.31477073,91.80827779
+চট্টগ্রাম বন্দর - Ancillary Unit I,Fulfillment Center,64121,2540138.53,22.30637651,91.80331642
+Port Zone Hub 22 Main Terminal,Primary Maritime Hub,102739,5711285.17,22.3277459,91.7811302
+Port Zone Hub 22 - Ancillary Unit A,Cross-Docking Terminal,22790,4031616.86,22.33295196,91.77735922
+Port Zone Hub 22 - Ancillary Unit B,Fulfillment Center,39861,4769797.92,22.32210333,91.78233508
+Port Zone Hub 22 - Ancillary Unit C,Cold Storage Hub,27638,4191836.35,22.33211865,91.78220443
+Port Zone Hub 22 - Ancillary Unit D,Cold Storage Hub,44802,3127651.37,22.33094705,91.77878132
+Port Zone Hub 22 - Ancillary Unit E,Cold Storage Hub,24312,2868714.75,22.32473398,91.78336731
+Port Zone Hub 22 - Ancillary Unit F,Fulfillment Center,27831,4431867.53,22.33469693,91.78207718
+Port Zone Hub 22 - Ancillary Unit G,Cross-Docking Terminal,42683,2033093.03,22.33010579,91.78477737
+Port Zone Hub 22 - Ancillary Unit H,Container Depot,56424,4544175.58,22.32075651,91.78412506
+Port Zone Hub 22 - Ancillary Unit I,Container Depot,54829,4721452.05,22.32827757,91.77470903
+Port Zone Hub 23 Main Terminal,Primary Maritime Hub,141043,6062983.81,22.3353653,91.7680061
+Port Zone Hub 23 - Ancillary Unit A,Cross-Docking Terminal,21525,4552195.68,22.33291218,91.77439237
+Port Zone Hub 23 - Ancillary Unit B,Cross-Docking Terminal,57590,1304235.12,22.33931435,91.76708182
+Port Zone Hub 23 - Ancillary Unit C,Cold Storage Hub,67710,2298628.85,22.33477574,91.77437992
+Port Zone Hub 23 - Ancillary Unit D,Container Depot,32983,1378642.88,22.333547,91.7617791
+Port Zone Hub 23 - Ancillary Unit E,Cold Storage Hub,58188,2778598.55,22.33578749,91.77339399
+Port Zone Hub 23 - Ancillary Unit F,Bulk Material Storage,71899,2441395.3,22.33147148,91.7681758
+Port Zone Hub 23 - Ancillary Unit G,Fulfillment Center,58816,4339998.15,22.34140261,91.76146054
+Port Zone Hub 23 - Ancillary Unit H,Fulfillment Center,57952,3487689.8,22.33072883,91.76840874
+Port Zone Hub 23 - Ancillary Unit I,Bulk Material Storage,22411,3483256.32,22.33739224,91.7650097
+Port Zone Hub 24 Main Terminal,Primary Maritime Hub,147879,6362185.38,22.2219413,91.8377745
+Port Zone Hub 24 - Ancillary Unit A,Container Depot,60162,3122254.46,22.22443218,91.83085121
+Port Zone Hub 24 - Ancillary Unit B,Cold Storage Hub,39233,3255535.94,22.22814325,91.84093989
+Port Zone Hub 24 - Ancillary Unit C,Bulk Material Storage,62485,4391401.43,22.21761841,91.83475227
+Port Zone Hub 24 - Ancillary Unit D,Fulfillment Center,51994,3669235.14,22.225149,91.83166866
+Port Zone Hub 24 - Ancillary Unit E,Container Depot,66947,3102631.91,22.22861781,91.83417685
+Port Zone Hub 24 - Ancillary Unit F,Container Depot,32125,1516597.69,22.21873926,91.83821045
+Port Zone Hub 24 - Ancillary Unit G,Cold Storage Hub,66663,2607798.48,22.21886353,91.84165738
+Port Zone Hub 24 - Ancillary Unit H,Container Depot,22855,1814710.69,22.21691218,91.8442709
+Port Zone Hub 24 - Ancillary Unit I,Cold Storage Hub,21768,4037381.16,22.21790838,91.84289862
